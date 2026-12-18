@@ -9,7 +9,7 @@ environment:
 
 dependencies:
 #  ffmpeg_kit_https_flutter: ^1.0.2
-  ffmpeg_kit_flutter_new_https_gpl: ^1.1.0
+  ffmpeg_kit_flutter_new_https_gpl: ^4.0.0
 #  ffmpeg_kit_https_flutter:
 ##    path: C:\dev\github\ffmpeg-kit-https-flutter
 #    git:
